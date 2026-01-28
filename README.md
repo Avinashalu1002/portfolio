@@ -8,7 +8,7 @@ Visit: # Avinash D - Portfolio Website
 Professional resume website showcasing my experience as a Python Backend & AI/ML Engineer.
 
 ## Live Website
-Visit: https://avinashdamu321-ops.github.io/profile/
+Visit: https://avinashalu1002.github.io/portfolio/
 
 ## Features
 - Responsive design
